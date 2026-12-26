@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>PureX · Premium Laptop Cleaning Solution · 3 Surfaces. 1 Solution.</title>
+<meta name="description" content="PureX 3-in-1 laptop cleaning spray for screen, keyboard and body. Ammonia-free, streak-free, 1000+ sprays per 100 ml bottle. Available at MacHub, Sri Lanka.">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="assets/logo_black.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=Sora:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="top">
+  <div class="nav__in">
+    <a class="nav__logo" href="#top" aria-label="PureX home"><img src="assets/logo_black.png" alt="PureX" width="1177" height="333"></a>
+    <nav class="nav__links" aria-label="Sections">
+      <a href="#surfaces">Overview</a>
+      <a href="#why">Why PureX</a>
+      <a href="#how">How to use</a>
+      <a href="#specs">Specs</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn--sm" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy</a>
+  </div>
+</header>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<main>
+
+  <!-- ============ 1. HERO ============ -->
+  <section class="hero zone" id="hero" data-zone="hero">
+    <div class="hero__copy">
+      <p class="eyebrow reveal">Premium Laptop Cleaning Solution</p>
+      <h1 class="hero__logo reveal"><img src="assets/logo_black.png" alt="PureX" width="1177" height="333"></h1>
+      <p class="hero__sub reveal">Three surfaces. One solution.</p>
+      <p class="hero__lead reveal">Fingerprints on the screen, dust in the keys, grime on the body. One spray, no harsh ammonia, streak-free shine.</p>
+      <div class="hero__cta reveal">
+        <a class="btn" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a>
+        <a class="link" href="#how">How to use <span aria-hidden="true">›</span></a>
+      </div>
+    </div>
+    <img class="fb fb--hero" src="assets/bottle_front.webp" alt="PureX laptop cleaning spray bottle, front">
+  </section>
+
+  <!-- ============ 2. THREE SURFACES (pinned) ============ -->
+  <section class="pin zone" id="surfaces" data-zone="surfaces" style="--len:3.4">
+    <div class="pin__stage">
+      <div class="pin__copy pin__copy--left surf">
+        <p class="eyebrow">3-in-1</p>
+        <h2 class="h2">Touched all day.<br><span class="muted">Cleaned with one spray.</span></h2>
+        <ol class="feats">
+          <li class="feat" data-i="0">
+            <span class="feat__n">1</span>
+            <div><h3>Screen</h3><p>Removes smudges and fingerprints for a clear, streak-free view.</p></div>
+          </li>
+          <li class="feat" data-i="1">
+            <span class="feat__n">2</span>
+            <div><h3>Keyboard</h3><p>Removes dust and debris from between the keys.</p></div>
+          </li>
+          <li class="feat" data-i="2">
+            <span class="feat__n">3</span>
+            <div><h3>Body</h3><p>Removes everyday surface contaminants from the case.</p></div>
+          </li>
+        </ol>
+        <div class="dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <a class="btn btn--ghost after" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a>
+      </div>
+      <img class="fb fb--right" src="assets/bottle_side.webp" alt="PureX bottle side label: 3 surfaces, 1 solution">
+    </div>
+  </section>
+
+  <!-- ============ 3. CLEAN. CLEAR. PRECISE. (pinned) ============ -->
+  <section class="pin zone" id="clean" data-zone="clean" style="--len:2.4">
+    <div class="pin__stage">
+      <div class="pin__copy pin__copy--right clean">
+        <p class="eyebrow">Clean. Clear. Precise.</p>
+        <h2 class="h2">Streak-free shine.<br><span class="muted">Without harsh ammonia.</span></h2>
+        <ul class="ticks">
+          <li><b>No harsh ammonia.</b> Designed to safely eliminate fingerprints, dust and grime.</li>
+          <li><b>Streak-free.</b> A flawless shine on screen, keys and body.</li>
+          <li><b>Disinfects</b> high-touch surfaces.</li>
+          <li><b>Non-ionic surfactants</b> as the active ingredient.</li>
+        </ul>
+        <a class="btn btn--ghost after" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a>
+      </div>
+      <img class="fb fb--left" src="assets/bottle_back.webp" alt="PureX bottle back label: clean, clear, precise">
+    </div>
+  </section>
+
+  <!-- ============ 4. LINE-UP: bottles hover in one by one (pinned) ============ -->
+  <section class="pin zone" id="lineup" data-zone="lineup" style="--len:2.6">
+    <div class="pin__stage">
+      <div class="lineup__head">
+        <h2 class="h2 center">1000+ sprays.<br><span class="muted">In every 100 ml bottle.</span></h2>
+      </div>
+      <div class="lineup__caps">
+        <div class="cap" data-i="0"><b>Front</b><span>Premium Laptop Cleaning Solution</span></div>
+        <div class="cap" data-i="1"><b>Side</b><span>3 Surfaces. 1 Solution.</span></div>
+        <div class="cap" data-i="2"><b>Back</b><span>Clean. Clear. Precise.</span></div>
+      </div>
+      <div class="lineup__cta"><a class="btn" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a></div>
+      <div class="fb fb--row"><img src="assets/bottle_front.webp" alt=""><img src="assets/bottle_side.webp" alt=""><img src="assets/bottle_back.webp" alt=""></div>
+    </div>
+  </section>
+
+  <!-- ============ 5. WHY PUREX ============ -->
+  <section class="sec solid" id="why">
+    <div class="wrap">
+      <p class="eyebrow center">Why PureX</p>
+      <h2 class="h2 center">Not every wipe is made for your laptop.<br><span class="muted">PureX is.</span></h2>
+      <div class="compare" role="table" aria-label="PureX compared with common alternatives">
+        <div class="compare__row compare__head" role="row">
+          <span role="columnheader"></span>
+          <span role="columnheader" class="is-px">PureX</span>
+          <span role="columnheader">Dry tissue</span>
+          <span role="columnheader">Household cleaner</span>
+          <span role="columnheader">Ammonia spray</span>
+        </div>
+        <div class="compare__row" role="row">
+          <span role="rowheader">Made for screen, keyboard and body</span>
+          <span class="is-px yes" role="cell">Yes</span><span role="cell" class="no">General use</span><span role="cell" class="no">General use</span><span role="cell" class="no">General use</span>
+        </div>
+        <div class="compare__row" role="row">
+          <span role="rowheader">Ammonia-free</span>
+          <span class="is-px yes" role="cell">Yes</span><span role="cell" class="na">No liquid</span><span role="cell" class="no">Varies</span><span role="cell" class="no">No</span>
+        </div>
+        <div class="compare__row" role="row">
+          <span role="rowheader">Active ingredient</span>
+          <span class="is-px txt" role="cell">Non-ionic surfactants</span><span role="cell" class="na">None</span><span role="cell" class="no">Varies</span><span role="cell" class="no">Ammonia</span>
+        </div>
+        <div class="compare__row" role="row">
+          <span role="rowheader">Streak-free shine</span>
+          <span class="is-px yes" role="cell">Yes</span><span role="cell" class="no">Not stated</span><span role="cell" class="no">Not stated</span><span role="cell" class="no">Not stated</span>
+        </div>
+        <div class="compare__row" role="row">
+          <span role="rowheader">Disinfects high-touch surfaces</span>
+          <span class="is-px yes" role="cell">Yes</span><span role="cell" class="no">No</span><span role="cell" class="no">Varies</span><span role="cell" class="no">Varies</span>
+        </div>
+      </div>
+      <p class="swipe">Swipe to compare ›</p>
+      <div class="center mt"><a class="btn" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a></div>
+    </div>
+  </section>
+
+  <!-- ============ 6. HOW TO USE ============ -->
+  <section class="sec solid mist" id="how">
+    <div class="wrap">
+      <p class="eyebrow center">How to use</p>
+      <h2 class="h2 center">Cloth first. Then wipe.<br><span class="muted">Three steps, every surface.</span></h2>
+      <div class="steps">
+        <article class="step io">
+          <div class="step__art" aria-hidden="true">
+            <svg viewBox="0 0 200 140">
+              <g class="a-bottle"><rect x="28" y="48" width="34" height="74" rx="9" fill="#0A0A0A"/><rect x="36" y="30" width="18" height="20" rx="3" fill="#1C1C1E"/><rect x="40" y="18" width="10" height="13" rx="2" fill="#1C1C1E"/><rect x="50" y="21" width="12" height="5" rx="2" fill="#1C1C1E"/></g>
+              <g class="a-mist" fill="#A8ABB0"><circle cx="78" cy="24" r="3"/><circle cx="90" cy="20" r="2.5"/><circle cx="88" cy="30" r="2.5"/><circle cx="100" cy="26" r="2"/><circle cx="102" cy="36" r="2"/><circle cx="112" cy="32" r="1.8"/></g>
+              <path class="a-cloth" d="M110 74 q22 -10 52 0 q6 22 0 44 q-28 8 -54 0 q-6 -22 2 -44z" fill="#DADBDD"/>
+              <path d="M118 84 q18 -6 36 0 M116 96 q20 -6 40 0 M118 108 q18 -6 36 0" stroke="#C4C6C9" stroke-width="2" fill="none"/>
+            </svg>
+          </div>
+          <span class="step__n">01</span>
+          <h3>Spray on the cloth</h3>
+          <p>Spray evenly onto a microfiber cloth before application.</p>
+        </article>
+        <article class="step io">
+          <div class="step__art" aria-hidden="true">
+            <svg viewBox="0 0 200 140">
+              <rect x="40" y="18" width="120" height="78" rx="6" fill="none" stroke="#0A0A0A" stroke-width="4"/>
+              <rect x="48" y="26" width="104" height="62" rx="2" fill="#F2F2F0"/>
+              <path d="M24 104 h152 l-10 14 h-132z" fill="#0A0A0A"/>
+              <rect x="34" y="108" width="132" height="3" rx="1.5" fill="#3a3a3c"/>
+              <path class="a-wipe" d="M70 40 q14 -6 28 0 q4 14 0 28 q-14 5 -28 0 q-4 -14 0 -28z" fill="#DADBDD" stroke="#C4C6C9" stroke-width="2"/>
+            </svg>
+          </div>
+          <span class="step__n">02</span>
+          <h3>Wipe screen, keys, body</h3>
+          <p>One cloth for all three surfaces: screen, keyboard and body.</p>
+        </article>
+        <article class="step io">
+          <div class="step__art" aria-hidden="true">
+            <svg viewBox="0 0 200 140">
+              <rect x="70" y="22" width="100" height="66" rx="5" fill="none" stroke="#0A0A0A" stroke-width="4"/>
+              <path d="M58 96 h124 l-8 12 h-108z" fill="#0A0A0A"/>
+              <g transform="translate(-6 10)"><rect x="18" y="44" width="28" height="60" rx="8" fill="#0A0A0A"/><rect x="25" y="30" width="14" height="16" rx="3" fill="#1C1C1E"/><rect x="38" y="33" width="10" height="4" rx="2" fill="#1C1C1E"/></g>
+              <g fill="#A8ABB0" class="a-mist2"><circle cx="54" cy="40" r="2.5"/><circle cx="62" cy="36" r="2"/><circle cx="62" cy="46" r="2"/></g>
+              <circle cx="118" cy="56" r="26" fill="#fff" stroke="#0A0A0A" stroke-width="4"/>
+              <path d="M100 38 L136 74" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <span class="step__n">03</span>
+          <h3>Never spray the device</h3>
+          <p>Do not spray directly on the device. Always use the cloth.</p>
+        </article>
+      </div>
+      <div class="center mt"><a class="btn" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a></div>
+    </div>
+  </section>
+
+  <!-- ============ 7. TRUST ============ -->
+  <section class="sec solid trust" id="trust">
+    <div class="wrap">
+      <h2 class="h3 center">Made with care in Sri Lanka.</h2>
+      <ul class="badges">
+        <li class="io"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="2.5"/><path d="M15 24.5l6 6 12-13" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>ISO 9001:2015</b><span>Certified manufacturer</span></li>
+        <li class="io"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4l16 6v12c0 11-7 18-16 22C15 40 8 33 8 22V10z" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/><path d="M17 24l5 5 9-10" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><b>GMP</b><span>Certified manufacturer</span></li>
+        <li class="io"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 44s14-13 14-25a14 14 0 10-28 0c0 12 14 25 14 25z" fill="none" stroke="currentColor" stroke-width="2.5"/><circle cx="24" cy="19" r="5" fill="currentColor"/></svg><b>Made in Sri Lanka</b><span>by Ognos (Pvt) Ltd</span></li>
+        <li class="io"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M16 14l8-8 8 8M24 6v20M10 22l-4 14 14 2M38 22l4 14-14 2" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></svg><b>PET bottle</b><span>Refill or recycle</span></li>
+      </ul>
+      <p class="trust__note">Exclusively packed for MacHub (Pvt) Ltd.</p>
+    </div>
+  </section>
+
+  <!-- ============ 8. SPECS ============ -->
+  <section class="sec solid" id="specs">
+    <div class="wrap">
+      <h2 class="h2">Tech specs</h2>
+      <dl class="specs">
+        <div class="io"><dt>Volume</dt><dd class="big">100 ± 1 ml</dd></div>
+        <div class="io"><dt>Sprays</dt><dd class="big">1000+</dd></div>
+        <div class="io"><dt>Surfaces</dt><dd>Screen<br>Keyboard<br>Body</dd></div>
+        <div class="io"><dt>Active ingredient</dt><dd>Non-ionic surfactants</dd></div>
+        <div class="io"><dt>Formula</dt><dd>No harsh ammonia<br>Streak-free shine<br>Disinfects high-touch surfaces</dd></div>
+        <div class="io"><dt>Direction of use</dt><dd>Spray evenly on a microfiber cloth first. Do not spray directly on the device.</dd></div>
+        <div class="io"><dt>Bottle</dt><dd>Clear PET with black pump sprayer and clear cap<br>Refill or recycle</dd></div>
+        <div class="io"><dt>Manufacturer</dt><dd>Ognos (Pvt) Ltd, Sri Lanka<br>ISO 9001:2015 and GMP certified</dd></div>
+        <div class="io"><dt>Packed for</dt><dd>MacHub (Pvt) Ltd</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ============ 9. GALLERY ============ -->
+  <section class="sec solid" id="gallery">
+    <div class="wrap">
+      <h2 class="h2 center">Every side, every detail.</h2>
+      <div class="gallery">
+        <figure class="io"><img src="assets/bottle_front.webp" alt="PureX bottle front" loading="lazy" width="960" height="1280"><figcaption>Front</figcaption></figure>
+        <figure class="io"><img src="assets/bottle_side.webp" alt="PureX bottle side" loading="lazy" width="960" height="1280"><figcaption>Side</figcaption></figure>
+        <figure class="io"><img src="assets/bottle_back.webp" alt="PureX bottle back" loading="lazy" width="960" height="1280"><figcaption>Back</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 10. FAQ ============ -->
+  <section class="sec solid mist" id="faq">
+    <div class="wrap wrap--narrow">
+      <h2 class="h2 center">Questions, answered.</h2>
+      <div class="faq">
+        <details open><summary>Is it safe on my laptop screen?</summary><p>PureX is designed to safely eliminate fingerprints, dust and grime without harsh ammonia. Spray it onto a microfiber cloth first, then wipe. Do not spray directly on the device.</p></details>
+        <details><summary>How many uses do I get?</summary><p>Every 100 ± 1 ml bottle gives you 1000+ sprays.</p></details>
+        <details><summary>How do I use it?</summary><p>Spray evenly on a microfiber cloth, then wipe the screen, keyboard and body. Never spray directly on the device.</p></details>
+        <details><summary>What is in it?</summary><p>The active ingredient is non-ionic surfactants. There is no harsh ammonia, and it disinfects high-touch surfaces.</p></details>
+        <details><summary>Who makes PureX?</summary><p>PureX is manufactured in Sri Lanka by Ognos (Pvt) Ltd, an ISO 9001:2015 and GMP certified manufacturer, and exclusively packed for MacHub (Pvt) Ltd.</p></details>
+        <details><summary>Where can I buy it?</summary><p>At MacHub. Visit <a href="https://www.machub.lk" target="_blank" rel="noopener">www.machub.lk</a> or call <a href="tel:+94711818880">071 1818 880</a>.</p></details>
+        <details><summary>Can I recycle the bottle?</summary><p>Yes. The bottle is PET: refill or recycle.</p></details>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 11. FINAL CTA (3D) ============ -->
+  <section class="buy zone" id="buy" data-zone="buy">
+    <div class="buy__copy">
+      <p class="eyebrow">Available at MacHub</p>
+      <h2 class="h1">Clean screen.<br>Clean keys.<br>Clean body.</h2>
+      <p class="buy__lead">PureX: three surfaces, one solution. 100 ml, 1000+ sprays.</p>
+      <div class="buy__cta">
+        <a class="btn btn--lg" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a>
+        <a class="link" href="tel:+94711818880">Call 071 1818 880 <span aria-hidden="true">›</span></a>
+      </div>
+      <p class="buy__fine">www.machub.lk</p>
+    </div>
+    <img class="fb fb--buy" src="assets/bottle_front.webp" alt="PureX bottle">
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <img class="foot__logo" src="assets/logo_black.png" alt="PureX" width="1177" height="333">
+    <p>Premium Laptop Cleaning Solution · Purity · Precision · Technology</p>
+    <p>Exclusively packed for MacHub (Pvt) Ltd · <a href="https://www.machub.lk" target="_blank" rel="noopener">www.machub.lk</a> · <a href="tel:+94711818880">071 1818 880</a></p>
+    <p>Manufactured by Ognos (Pvt) Ltd, Sri Lanka · ISO 9001:2015 · GMP</p>
+    <p class="foot__fine">Spray on a microfiber cloth first. Do not spray directly on the device.</p>
+  </div>
+</footer>
+
+<!-- Sticky buy bar: always on mobile, appears after the hero on desktop -->
+<div class="buybar" id="buybar">
+  <div class="buybar__in">
+    <div class="buybar__txt"><b>PureX</b><span>3 Surfaces. 1 Solution.</span></div>
+    <a class="btn btn--sm" href="https://www.machub.lk" target="_blank" rel="noopener" data-buy>Buy at MacHub</a>
+  </div>
+</div>
+
+<script type="importmap">{ "imports": { "three": "./vendor/three/three.module.js" } }</script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
